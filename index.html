@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="index.css">
+	<link rel="stylesheet" href="default-mini.css">
+</head>
+<body class="pb60">
+	<header>
+		<div class="wrap pr">
+			<div class="pl16 pr16 df mt40 mb-mt35 g15 mb-g10">
+				<div class="bgcdgy brrd25 mb-brrd20 p25 mb-p15"><img width="38" style="width: clamp(24px, 4vw, 38px); min-width: 24px;" src="img/logo.svg" alt=""></div>
+				<div class="bgcdgy brrd25 mb-brrd20 df jcc aic w100p pr pt35 pb35 mb-p10 mb-jcfe">
+					<div class="df g50 mb-dn">
+						<a class="fz16" href="#">Дашборд</a>
+						<a class="fz16" href="#">F.A.Q.</a>
+						<a class="fz16" href="#">Контакты</a>
+					</div>
+					<a style="right: 13px;" class="btn btn_header fw400 mb-fz14 mb-p10 mb-ps bgcw pa">
+						Загрузить
+					</a>
+					<img id="menuTrigger" class="dn mb-df ml15 cp" src="img/menu.svg" alt="">
+				</div>
+			</div>
+			<div id="menu" style="top: calc(100% + 5px); right: 15px; width: 200px; z-index: 100; display: none;" class="pa bgcdgy brrd25 p25 df mb-df fdc g20">
+				<a class="fz16" href="#">Дашборд</a>
+				<a class="fz16" href="#">F.A.Q.</a>
+				<a class="fz16" href="#">Контакты</a>
+			</div>
+		</div>
+	</header>
+
+	<section class="promo mt15 mb-mt10">
+		<div class="wrap">
+			<div class="df fdc bgcdgy brrd40 mb-brrd20 p30 mb-p20 mb-pt25">
+				<img src="img/promo_txt.svg" alt="">
+				<img style="margin: 0 auto; margin-top: -4vw; max-width: 90%;" width="996" src="img/promo.png" alt="">
+				<div class="inner_wrap">
+					<div class="df jcsb mt95 mb-mt25 cw g20 fww">
+						<h1 class="fz60 mb-fz45 fw400">Отклонение<br> фродовых<br> Bid Requstest</h1>
+						<p class="fw200 fz26">Интеллектуальная система защиты от фрода в real-<br class="mb-dn">time рекламных аукционах по протоколу OpenRTB.<br class="mb-dn"> С адаптацией под высоконагруженный RTB-трафик<br class="mb-dn"> и совместимостью с DSP, SSP и Ad Exchange.</p>
+					</div>
+				</div>
+				<div class="brb1lw w100p mt40 mb-mt25">
+				</div>
+				<div class="inner_wrap mt40 mb-mt25">
+					<div style="opacity: .3;" class="df jcsb mb40 mb-mb25 g16 fww">
+						<img class="mb-z_8" src="img/verificator_rinka1.svg" alt="">
+						<img class="mb-z_8" src="img/verificator_rinka2.svg" alt="">
+						<img class="mb-z_8" src="img/verificator_rinka3.svg" alt="">
+						<img class="mb-z_8" src="img/verificator_rinka4.svg" alt="">
+					</div>
+					<p style="opacity: 0.8;" class="cw fw200 fz16">наши данные полностью синхронизированы с ключевыми верификаторами рынка</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="mt80 mb-mt65">
+		<div class="wrap">
+			<article class="df jcc">
+				<blockquote class="df fdc aic tac g30" style="width: 940px; max-width: 90%;">
+					<p class="fz36 fw300 mb-fz26" style="letter-spacing: -.05em;">Наша платформа впервые на рынке начинает использовать технологию pre-bid anti-fraud — <span style="color:#B2B3B0">теперь защита рекламного бюджета начинается ещё до участия в аукционе. Разработано совместно с командой Botfaqtor.ru — лидера рынка антифрод кибербезопастности в России.</span></p>
+					<div style="border-bottom: 1px solid #000; width: 100px; height: 1px;"></div>
+					<cite style="font-style:normal" class="fz26 mb-fz22 fw200">Кузнецов Владимир <br>Технический директор  Admatica</cite>
+				</blockquote>
+			</article>
+		</div>
+	</section>
+
+	<section class="mt80 mb-mt65">
+		<div class="wrap">
+			<h2 class="tac mb40">Быстро про самое важное</h2>
+			<div style="border-top: 1px solid #DEDEDE; border-bottom: 1px solid #DEDEDE;" class="df fdc pb30 pt30">
+				<div onclick="$(this).next().slideToggle();$(this).children('.dropdown_arrow').toggleClass('dropdown_arrow_rotated')" class="df jcsb aic cp">
+					<div class="fz26">Зачем мы нужны ?</div>
+					<img class="dropdown_arrow"src="img/about_main_arrow.svg" alt="">
+				</div>
+				<p class="fz22 fw200 pt30 dn">Большинство антифрод-систем срабатывают после сделки, когда рекламодатель уже заплатил.
+				Мы действуем раньше — анализируем и блокируем подозрительный трафик на pre-bid уровне, до участия в аукционе.
+				Ваши деньги не уходят в фрод, а реклама работает только на реальных пользователей.</p>
+			</div>
+			<div style="border-bottom: 1px solid #DEDEDE;" class="df fdc pb30 pt30">
+				<div onclick="$(this).next().slideToggle();$(this).children('.dropdown_arrow').toggleClass('dropdown_arrow_rotated')" class="df jcsb aic cp">
+					<div class="fz26">Как работает наш сервис ?</div>
+					<img class="dropdown_arrow"src="img/about_main_arrow.svg" alt="">
+				</div>
+				<p class="fz22 fw200 pt30 dn">Большинство антифрод-систем срабатывают после сделки, когда рекламодатель уже заплатил.
+				Мы действуем раньше — анализируем и блокируем подозрительный трафик на pre-bid уровне, до участия в аукционе.
+				Ваши деньги не уходят в фрод, а реклама работает только на реальных пользователей.</p>
+			</div>
+			<div style="border-bottom: 1px solid #DEDEDE;" class="df fdc pb30 pt30">
+				<div onclick="$(this).next().slideToggle();$(this).children('.dropdown_arrow').toggleClass('dropdown_arrow_rotated')" class="df jcsb aic cp">
+					<div class="fz26">Наши преимущества ?</div>
+					<img class="dropdown_arrow"src="img/about_main_arrow.svg" alt="">
+				</div>
+				<p class="fz22 fw200 pt30 dn">Большинство антифрод-систем срабатывают после сделки, когда рекламодатель уже заплатил.
+				Мы действуем раньше — анализируем и блокируем подозрительный трафик на pre-bid уровне, до участия в аукционе.
+				Ваши деньги не уходят в фрод, а реклама работает только на реальных пользователей.</p>
+			</div>
+			<div style="border-bottom: 1px solid #DEDEDE;" class="df fdc pb30 pt30">
+				<div onclick="$(this).next().slideToggle();$(this).children('.dropdown_arrow').toggleClass('dropdown_arrow_rotated')" class="df jcsb aic cp">
+					<div class="fz26">Кому подходит ?</div>
+					<img class="dropdown_arrow"src="img/about_main_arrow.svg" alt="">
+				</div>
+				<p class="fz22 fw200 pt30 dn">Большинство антифрод-систем срабатывают после сделки, когда рекламодатель уже заплатил.
+				Мы действуем раньше — анализируем и блокируем подозрительный трафик на pre-bid уровне, до участия в аукционе.
+				Ваши деньги не уходят в фрод, а реклама работает только на реальных пользователей.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="mt100 mb-mt65">
+		<div class="wrap">
+			<div class="df fdc bgcdgy brrd40 mb-brrd20 p30 mb-p20 mb-pt25 pb60">
+				<div class="inner_wrap pt70 mb-pt0">
+					<div class="df aifs g30 jcsb mb-fww">
+						<div class="w50p" style="width: 100%; max-width: 559px;">
+							<h2 class="cw fw400">Наши данные<br> Ваше решение</h2>
+							<p style="opacity: .6;" class="fw200 fz16 cw mt10">мы анализируем и даем возможность блокировки на<br> вашей строне </p>
+							<button class="btn mt55 bgco cw fw200 mb70 mb-mt30 mb-mb50">Попробовать</button>
+							<div class="brrd30 cw p40 mb-p10 pt45 pb45 mt70 mb-mt0 mb-pt30" style="width: 100%; max-width: 559px; background-color: #292927;">
+								<img src="img/our_data1.svg" alt="">
+								<p class="mt50 fz36 mb-fz26 fw300 mb-mt40">Скорость и эффективность</p>
+								<p style="opacity: .6;" class="fw200 fz16 mt10">Актуальные данные за любой день с продвинутыми инструментами аналитики</p>
+							</div>
+						</div>
+						<div class="brrd30 cw p40 mb-p10 pt45" style="width: 100%; max-width: 559px; background-color: #292927;">
+							<img src="img/our_data2.svg" alt="">
+							<p class="mt50 fz36 mb-fz26 fw300 mb-mt40">Данные в рельном времени</p>
+							<p style="opacity: .6;" class="fw200 fz16 mt10">Определение фродовых запросов происходит за 0,001 секунду</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="mt60">
+		<div class="wrap">
+			<h2 class="tac">Преимущества<br>
+				использования сервиса</h2>
+
+			<div class="df jcc g10 mt35">
+				<button onclick="$('.preimushestvo_block1').addClass('df');$('.preimushestvo_block1').removeClass('dn');$('.preimushestvo_block2').removeClass('df');$('.preimushestvo_block2').addClass('dn');$('.preimushestvo_nav_block').removeClass('preimushestvo_nav_block_chosened');$(this).addClass('preimushestvo_nav_block_chosened');" class="preimushestvo_nav_block preimushestvo_nav_block_chosened fz26 mb-fz16 fw200 p20 mb-p15 brrd20 ">Рекламодателям</button>
+				<button onclick="$('.preimushestvo_block2').addClass('df');$('.preimushestvo_block2').removeClass('dn');$('.preimushestvo_block1').removeClass('df');$('.preimushestvo_block1').addClass('dn');$('.preimushestvo_nav_block').removeClass('preimushestvo_nav_block_chosened');$(this).addClass('preimushestvo_nav_block_chosened');" class="preimushestvo_nav_block fz26 mb-fz16 fw200 p20 mb-p15 brrd20">Programmatic-платформам</button>
+			</div>
+
+			<div class="preimushestvo_block1 df fww mt80 mb-mt50 g10">
+				<div style="flex: 1 1 656px;" class="p50 df fdc jcsb pr mb-pl20 mb-pr20 cw bgcdgy brrd35">
+					<div class="fz36 pr70 mb-pr30">Защита бюджета <br>до списания денег</div>
+					<p class="mt40 fz22 fw200">Фрод отсеивается до участия в аукционе, а значит рекламодатель не платит ни рубля за ботов, подмены и фейковые показы. В отличие от post-bid решений, потерь просто не возникает.</p>
+					<div class="pa t50 r50 mb-r20 fw300">.01</div>
+				</div>
+				<div style="flex: 1 1 656px;" class="p50 df fdc jcsb pr mb-pl20 mb-pr20 bgcw brrd35">
+					<div class="fz36 pr70 mb-pr30">В аукцион попадает только валидный трафик, что напрямую повышает:</div>
+					<p class="mt40 fz22 fw200">CTR, Viewability, Conversions, и снижает CPA и CPL.</p>
+					<div class="pa t50 r50 mb-r20 fw300">.02</div>
+				</div>
+				<div style="flex: 1 1 656px;" class="p50 df fdc jcsb pr mb-pl20 mb-pr20 bgcw brrd35">
+					<div class="fz36 pr70 mb-pr30">Полная прозрачность programmatic-закупок</div>
+					<p class="mt40 fz22 fw200"><span class="fw700">Рекламодатель видит: </span><br>
+						какие источники блокируются, по каким причинам, какие SSP дают чистый трафик, что позволяет управлять инвестициями, а не «верить на слово».</p>
+					<div class="pa t50 r50 mb-r20 fw300">.03</div>
+				</div>
+				<div style="flex: 1 1 656px;" class="p50 df fdc jcsb pr mb-pl20 mb-pr20 bgco brrd35">
+					<div class="fz36 pr70 mb-pr30">Конкурентное преимущество в oRTB</div>
+					<p class="mt40 fz22 fw200"><span class="fw700">Когда конкуренты тратят бюджет на фрод, вы: </span><br>побеждаете в аукционе чаще, выкупаете более качественные показы, достигаете результатов быстрее и дешевле.</p>
+					<div class="pa t50 r50 mb-r20 fw300">.04</div>
+				</div>
+			</div>
+			<div class="preimushestvo_block2 dn fww mt80 mb-mt50 g10">
+				<div style="flex: 1 1 656px;" class="p50 df fdc jcsb pr mb-pl20 mb-pr20 cw bgcdgy brrd35">
+					<div class="fz36 pr70 mb-pr30">Снижение нагрузки <br>на инфраструктуру</div>
+					<p class="mt40 fz22 fw200">Фрод отсеивается до участия в аукционе, а значит рекламодатель не платит ни рубля за ботов, подмены и фейковые показы. В отличие от post-bid решений, потерь просто не возникает.</p>
+					<div class="pa t50 r50 mb-r20 fw300">.01</div>
+				</div>
+				<div style="flex: 1 1 656px;" class="p50 df fdc jcsb pr mb-pl20 mb-pr20 bgcw brrd35">
+					<div class="fz36 pr70 mb-pr30">Повышение качества инвентаря и доверия рынка</div>
+					<p class="mt40 fz22 fw200">CTR, Viewability, Conversions, и снижает CPA и CPL.</p>
+					<div class="pa t50 r50 mb-r20 fw300">.02</div>
+				</div>
+				<div style="flex: 1 1 656px;" class="p50 df fdc jcsb pr mb-pl20 mb-pr20 bgcw brrd35">
+					<div class="fz36 pr70 mb-pr30">Рост реального оборота и LTV рекламодателей</div>
+					<p class="mt40 fz22 fw200"><span class="fw700">Рекламодатель видит: </span><br>
+						какие источники блокируются, по каким причинам, какие SSP дают чистый трафик, что позволяет управлять инвестициями, а не «верить на слово».</p>
+					<div class="pa t50 r50 mb-r20 fw300">.03</div>
+				</div>
+				<div style="flex: 1 1 656px;" class="p50 df fdc jcsb pr mb-pl20 mb-pr20 bgco brrd35">
+					<div class="fz36 pr70 mb-pr30">Снижение юридических и регуляторных рисков</div>
+					<p class="mt40 fz22 fw200"><span class="fw700">Когда конкуренты тратят бюджет на фрод, вы: </span><br>побеждаете в аукционе чаще, выкупаете более качественные показы, достигаете результатов быстрее и дешевле.</p>
+					<div class="pa t50 r50 mb-r20 fw300">.04</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	<section class="mt80">
+		<div class="wrap">
+			<div class="df fdc bgcdgy brrd40 mb-brrd20 p30 pb60">
+				<div class="inner_wrap pt70 mb-pt0">
+					<h2 class="cw fw400">Схема работы</h2>
+					<p style="opacity: .8;" class="fz26 cw mb-mt10 fw200">Pre-bid Anti-Fraud в oRTB</p>
+					<div class="df mt35 g30 mb-fdc mb-mt30">
+						<div class="w30p mb-w100p df fdc cw pt30">
+							<div class="fz36">1 этап</div>
+							<div class="fz16 mt20 fw300">Формируется Ad Request</div>
+							<div style="background-color: #FFFFFF0D; letter-spacing: -.02em;" class="brrd30 p20 fz16 tac mt20 fw100">Пользователь загружает сайт</div>
+							<div style="background-color: #FFFFFF0D; letter-spacing: -.02em;" class="brrd30 p20 fz16 tac mt7 fw100">плеер отправляет запрос на показ рекламы <br>(домен, устройство, IP, формат, User-Agent)</div>
+						</div>
+						<div class="mb-dn" style="height: 461px; border-right: 1px solid #FFFFFF0D;"></div>
+						<div class="dn mb-df" style="width: 100%; border-bottom: 1px solid #FFFFFF0D;"></div>
+						<div class="w50p mb-w100p df fdc cw">
+							<div class="fz36 mta">2 этап</div>
+							<div class="fz16 mt20 fw300">Проверка на Pre-bid этапе</div>
+							<div style="background-color: #FFFFFF0D; letter-spacing: -.02em;" class="brrd30 p20 fz16 mt20 fw100"><span class="fw700">AI-анализ:</span><br>
+								бот-трафик<br>
+								подмена доменов<br>
+								прокси, VPN<br>
+								bid spoofing и другие параметры</div>
+						</div>
+						<div class="mb-dn" style="height: 461px; border-right: 1px solid #FFFFFF0D;"></div>
+						<div class="dn mb-df" style="width: 100%; border-bottom: 1px solid #FFFFFF0D;"></div>
+						<div class="w50p mb-w100p df fdc cw">
+							<div class="fz36 mta">3 этап</div>
+							<div class="fz16 mt20 fw300">Pre-bid фильтрация</div>
+							<div style="background-color: #FFFFFF0D; letter-spacing: -.02em;" class="brrd30 p20 fz16 mt20 pt30 pb30 fw100 p20">Чpстый запрос 🡒 допускается к аукциону</div>
+							<div style="background-color: #FFFFFF0D; letter-spacing: -.02em;" class="brrd30 p20 fz16 mt7 pt30 pb30 fw100 mba">Фродовый запрос 🡒 блокируется ДО торгов</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	<section class="mt80 mb-mt65">
+		<div class="wrap">
+			<h2 class="tac fw400">Тарифы</h2>
+			<div  class="tac mt10 mb-mt65"><img style="max-width: 95%;" src="img/price.svg" alt=""></div>
+			<div style="margin-top: clamp(-150px,-10vw,-100px)" class="df g10 fww jcsa">
+				<div style="flex: 1 1 405px; max-width: 550px;" class="df fdc p50 bgcw brrd35 mb-pr20 mb-pl20">
+					<p class="mb20" style="color: #252525;">Тариф</p>
+					<h3 class="fw300">Стартовый</h3>
+					<p class="fz16 fw100 mb20">Для агентств, DSP, SSP и крупных рекламодателей. </p>
+					<p class="fz16 fw100 mb40">Количество проверок <br><span class="fw700">Bid Requstest: 100 млн</span></p>
+					<ul class="lsd pl20">
+						<li class="fw100 fz16">Проверка IP, User-Agent, устройства</li>
+						<li class="fw100 fz16">Полный AI-анализ bid-запросов</li>
+						<li class="fw100 fz16">Bot detection + bid spoofing</li>
+						<li class="fw100 fz16">Проверка доменов и placement’ов</li>
+						<li class="fw100 fz16">Анализ поведенческих сигналов</li>
+						<li class="fw100 fz16">Realtime-аналитика</li>
+						<li class="fw100 fz16">API + личный кабинет</li>
+						<li class="fw100 fz16">SLA по скорости</li>
+						<li class="fw100 fz16">Защита от сложных схем (фермы, CTV-фрод, click injection)</li>
+						<li class="fw100 fz16">Выделенные серверы и фильтрация прокси и VPN</li>
+						<li class="fw100 fz16">Интеграция на уровне SSP/DSP ядра</li>
+						<li class="fw100 fz16">White-label</li>
+						<li class="fw100 fz16">Персональный антифрод-аналитик</li>
+						<li class="fw100 fz16">Отчёты для регуляторов и брендов</li>
+					</ul>
+					<button class="btn bgco fw200 mt40">Попробовать</button>
+					<p class="fz70 mt10 fw300">49 000. -</p>
+				</div>
+				<div style="flex: 1 1 405px; max-width: 550px;" class="df fdc p50 bgcw brrd35 mb-pr20 mb-pl20">
+					<p class="mb20" style="color: #252525;">Тариф</p>
+					<h3 class="fw300">Оптимальный</h3>
+					<p class="fz16 fw100 mb20">Для агентств, DSP, SSP и крупных рекламодателей. </p>
+					<p class="fz16 fw100 mb40">Количество проверок <br><span class="fw700">Bid Requstest: 500 млн</span></p>
+					<ul class="lsd pl20">
+						<li class="fw100 fz16">Проверка IP, User-Agent, устройства</li>
+						<li class="fw100 fz16">Полный AI-анализ bid-запросов</li>
+						<li class="fw100 fz16">Bot detection + bid spoofing</li>
+						<li class="fw100 fz16">Проверка доменов и placement’ов</li>
+						<li class="fw100 fz16">Анализ поведенческих сигналов</li>
+						<li class="fw100 fz16">Realtime-аналитика</li>
+						<li class="fw100 fz16">API + личный кабинет</li>
+						<li class="fw100 fz16">SLA по скорости</li>
+						<li class="fw100 fz16">Защита от сложных схем (фермы, CTV-фрод, click injection)</li>
+						<li class="fw100 fz16">Выделенные серверы и фильтрация прокси и VPN</li>
+						<li class="fw100 fz16">Интеграция на уровне SSP/DSP ядра</li>
+						<li class="fw100 fz16">White-label</li>
+						<li class="fw100 fz16">Персональный антифрод-аналитик</li>
+						<li class="fw100 fz16">Отчёты для регуляторов и брендов</li>
+					</ul>
+					<button class="btn bgco fw200 mt40">Попробовать</button>
+					<p class="fz70 mt10 fw300">99 000.-</p>
+				</div>
+				<div style="flex: 1 1 405px; max-width: 550px;" class="df fdc p50 bgcw brrd35 mb-pr20 mb-pl20">
+					<p class="mb20" style="color: #252525;">Тариф</p>
+					<h3 class="fw300">Безлимитный</h3>
+					<p class="fz16 fw100 mb20">Для агентств, DSP, SSP и крупных рекламодателей. </p>
+					<p class="fz16 fw100 mb40">Количество проверок <br><span class="fw700">Bid Requstest: Безлимит</span></p>
+					<ul class="lsd pl20">
+						<li class="fw100 fz16">Проверка IP, User-Agent, устройства</li>
+						<li class="fw100 fz16">Полный AI-анализ bid-запросов</li>
+						<li class="fw100 fz16">Bot detection + bid spoofing</li>
+						<li class="fw100 fz16">Проверка доменов и placement’ов</li>
+						<li class="fw100 fz16">Анализ поведенческих сигналов</li>
+						<li class="fw100 fz16">Realtime-аналитика</li>
+						<li class="fw100 fz16">API + личный кабинет</li>
+						<li class="fw100 fz16">SLA по скорости</li>
+						<li class="fw100 fz16">Защита от сложных схем (фермы, CTV-фрод, click injection)</li>
+						<li class="fw100 fz16">Выделенные серверы и фильтрация прокси и VPN</li>
+						<li class="fw100 fz16">Интеграция на уровне SSP/DSP ядра</li>
+						<li class="fw100 fz16">White-label</li>
+						<li class="fw100 fz16">Персональный антифрод-аналитик</li>
+						<li class="fw100 fz16">Отчёты для регуляторов и брендов</li>
+					</ul>
+					<button class="btn bgco fw200 mt40">Попробовать</button>
+					<p class="fz70 mt10 fw300">149 000.-</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="mt80 mb-mt65">
+		<div class="wrap">
+			<div style="border: 2px solid #252525;" class="df fdc aic jcc brrd35 p50 mb-pr20 mb-pl20 pr">
+				<button class="pa mb-ps bgco p15 t50 df aic g10 mb-pr60 tal" style="border-radius: 100px; left: clamp(0px,17vw,250px); background-color: #FEDEAD;"><img src="img/learn_more.svg" alt="">узнай<br class="dn mb-df"> больше</button>
+				<h2 class="m70 mb-m5 mb-mt20 fw400 tac">Онлайн презентация продукта!</h2>
+				<p class="pa mb-ps fz26 fw200 b70 mb-mb10" style="">запишись прямо сейчас</p>
+				<button class="pa mb-ps bgco p20 pl30 pr30 b50 mb-pl65 mb-pr65" style="border-radius: 100px; right: clamp(0px,17vw,250px);">Записаться</button>
+			</div>
+		</div>
+	</section>
+
+	<footer class="mt80 cw mb-mt65">
+		<div class="wrap">
+			<div class="df g10 mb-fdc">
+				<div class="bgcdgy w100p p50 brrd35 df fdc mb-pr20 mb-pl20">
+					<img width="139" src="img/footer_logo.svg" alt="">
+					<h2 class="fw300 mt10 mb-mb30">Начнём!</h2>
+					<button class="btn bgco cw mta">Попробовать</button>
+				</div>
+				<div class="w100p">
+					<div class="bgcdgy p50 brrd35 mb-p20">
+						<p class="fz26" style="line-height: 47px;">Поддержка</p>
+						<p style="color: #BBBBBB;" class="fz16 fw200 mt10">У вас есть вопрос? <span class="fw300 cw">Давайте обсудим</span> его в телеграм.</p>
+						<p style="color: #BBBBBB;" class="fz16 fw200 mt20">Вы так же можете написать нам на email <a class="cw" href="mail:support@admatica.ru">support@admatica.ru</a></p>
+					</div>
+					<div class="bgcdgy p50 brrd35 mt10 df jcsa g50 mb-pr25 mb-pl25">
+						<a class="fz16" href="#">Дашборд</a>
+						<a class="fz16" href="#">F.A.Q.</a>
+						<a class="fz16" href="#">Контакты</a>
+					</div>
+				</div>
+				<div class="bgcdgy w30p p50 brrd35 tac df fdc aic mb-p20 mb-w100p">
+					<p class="fz16 fw00 mb-mb25">Следите <br>
+					за новостями <br>
+					в телеграм</p>
+					<img width="71" class="mta" src="img/ico-tg.svg" alt="">
+				</div>
+			</div>
+		</div>
+	</footer>
+
+
+	<script src="../default/js/jq.js"></script>
+	<script>
+		$(document).ready(function() {
+    const $menu = $('#menu');
+    const $menuTrigger = $('#menuTrigger');
+
+    if (!$menu.length || !$menuTrigger.length) return;
+
+    // Показать/скрыть меню по клику на триггер
+    $menuTrigger.on('click', function(e) {
+        e.stopPropagation();
+        $menu.fadeToggle(300); // Используем fadeToggle вместо toggle
+        $menu.attr('aria-expanded', function(i, attr) {
+            return attr === 'true' ? 'false' : 'true';
+        });
+    });
+
+    // Скрыть меню при клике вне его и вне триггера
+    $(document).on('click', function(e) {
+        if (!$menu.is(e.target) &&
+            $menu.has(e.target).length === 0 &&
+            !$menuTrigger.is(e.target) &&
+            $menu.is(':visible')) { // Проверяем, что меню видимо
+            $menu.fadeOut(300);
+            $menu.attr('aria-expanded', 'false');
+        }
+    });
+
+    // Скрыть меню при нажатии Escape
+    $(document).on('keydown', function(e) {
+        if (e.key === 'Escape' && $menu.is(':visible')) {
+            $menu.fadeOut(300);
+            $menu.attr('aria-expanded', 'false');
+        }
+    });
+});
+	</script>
+</body>
+</html>
